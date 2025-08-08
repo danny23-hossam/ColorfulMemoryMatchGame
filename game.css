@@ -1,0 +1,38 @@
+ #game{
+            display: none;;
+
+grid-template-rows: 100px 100px 100px ;
+grid-template-columns: 100px 100px 100px 100px;
+gap: 10px;
+ margin-bottom: 0;
+
+        }
+        .card{
+            background-color: darkgray;
+            width: 100px;
+            height: 100px;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+           
+            
+        }
+        .clicked-red{
+            background-color: red;
+
+        }
+        .clicked-green{
+            background-color: green;
+        }
+        .clicked-blue{
+            background-color: blue;
+        }
+        .clicked-orange{
+            background-color: orange;
+        }
+        .clicked-blueviolet{
+            background-color: blueviolet;
+        }
+        .clicked-aqua{
+            background-color: aqua;
+        }
